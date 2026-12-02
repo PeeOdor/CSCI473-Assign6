@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReadingList.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09847c34ffac1b5395adb4394bd663e8baca8cbe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9316a2d128edeab5904fde32c1cd2ca576a5a5e9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReadingList.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReadingList.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
