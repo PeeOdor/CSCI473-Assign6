@@ -1,0 +1,12 @@
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/bin/Debug/net10.0/ReadingList.Business.deps.json
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/bin/Debug/net10.0/ReadingList.Business.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/bin/Debug/net10.0/ReadingList.Business.pdb
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.AssemblyInfoInputs.cache
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.AssemblyInfo.cs
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.csproj.CoreCompileInputs.cache
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.sourcelink.json
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/refint/ReadingList.Business.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ReadingList.Business.pdb
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Business/obj/Debug/net10.0/ref/ReadingList.Business.dll

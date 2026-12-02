@@ -1,0 +1,190 @@
+:root {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2328;
+  background: #f6f7f9;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem 2rem;
+  background: #fff;
+  border: 1px solid #d8dde3;
+  border-radius: 10px;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+}
+
+.book-title {
+  overflow-wrap: anywhere;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.5rem 0.6rem;
+  font: inherit;
+  border: 1px solid #a9b1ba;
+  border-radius: 6px;
+}
+
+input[aria-invalid="true"] {
+  border-color: #b42318;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #1f5fbf;
+  background: #1f5fbf;
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #fff;
+  color: #1f5fbf;
+}
+
+button.danger {
+  background: #b42318;
+  border-color: #b42318;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #8ab4f8;
+  outline-offset: 2px;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.edit-form .row,
+.confirm .row {
+  margin-top: 0.75rem;
+}
+
+.add-form {
+  margin-bottom: 0.5rem;
+}
+
+.status {
+  min-height: 1.5em;
+  color: #1a7f37;
+  margin: 0.5rem 0;
+}
+
+.error {
+  color: #b42318;
+  margin: 0.4rem 0 0;
+}
+
+.error-box {
+  border: 1px solid #f1aeb5;
+  background: #fdf0f1;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.error-box p {
+  margin: 0 0 0.5rem;
+  color: #7a1c12;
+}
+
+.loading,
+.empty,
+.hint {
+  color: #59636e;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #e3e6ea;
+}
+
+.book-list li {
+  border-bottom: 1px solid #e3e6ea;
+}
+
+.book-link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #1f5fbf;
+  padding: 0.7rem 0.25rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.book-link:hover {
+  background: #f0f5ff;
+  text-decoration: underline;
+}
+
+.back {
+  margin-bottom: 1rem;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.facts dt {
+  font-weight: 600;
+  color: #59636e;
+}
+
+.facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.confirm {
+  border: 1px solid #f1aeb5;
+  background: #fdf0f1;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.confirm p {
+  margin: 0;
+}
+
+.actions {
+  margin-top: 0.5rem;
+}

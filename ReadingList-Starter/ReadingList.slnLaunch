@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Reading List (Web + API)",
+    "Projects": [
+      {
+        "Path": "ReadingList.Api\\ReadingList.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ReadingList.Web\\ReadingList.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

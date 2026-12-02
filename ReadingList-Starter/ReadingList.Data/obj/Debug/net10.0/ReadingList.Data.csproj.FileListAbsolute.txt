@@ -1,0 +1,16 @@
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/bin/Debug/net10.0/ReadingList.Data.deps.json
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/bin/Debug/net10.0/ReadingList.Data.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/bin/Debug/net10.0/ReadingList.Data.pdb
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/bin/Debug/net10.0/ReadingList.Business.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/bin/Debug/net10.0/ReadingList.Business.pdb
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.csproj.AssemblyReference.cache
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.AssemblyInfoInputs.cache
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.AssemblyInfo.cs
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.csproj.CoreCompileInputs.cache
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.sourcelink.json
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingL.B7945750.Up2Date
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/refint/ReadingList.Data.dll
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ReadingList.Data.pdb
+/workspaces/CSCI473-Assign6/ReadingList-Starter/ReadingList.Data/obj/Debug/net10.0/ref/ReadingList.Data.dll

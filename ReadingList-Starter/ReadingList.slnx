@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ReadingList.Business/ReadingList.Business.csproj" />
+  <Project Path="ReadingList.Data/ReadingList.Data.csproj" />
+  <Project Path="ReadingList.Api/ReadingList.Api.csproj" />
+  <Project Path="ReadingList.Web/ReadingList.Web.csproj" />
+</Solution>

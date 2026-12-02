@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reading list</title>
+</head>
+<body>
+    <h1>Reading list</h1>
+    <form id="add-book">
+        <label for="title">Book title</label>
+        <input id="title" required>
+        <button>Add book</button>
+    </form>
+    <p id="message" role="status"></p>
+    <ul id="books"></ul>
+
+    <script>
+        const booksUrl = "http://localhost:5050/api/books";
+        const books = document.querySelector("#books");
+        const title = document.querySelector("#title");
+        const message = document.querySelector("#message");
+
+        async function loadBooks() {
+            const response = await fetch(booksUrl);
+            if (!response.ok) throw new Error("Could not load the reading list.");
+            const list = await response.json();
+            books.replaceChildren();
+            for (const book of list) {
+                const item = document.createElement("li");
+                item.textContent = book.title;
+                books.append(item);
+            }
+            message.textContent = list.length === 0 ? "No books yet." : "";
+        }
+
+        document.querySelector("#add-book").addEventListener("submit", async (event) => {
+            event.preventDefault();
+            try {
+                const response = await fetch(booksUrl, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ title: title.value })
+                });
+                if (response.status === 400) throw new Error(await response.json());
+                if (!response.ok) throw new Error("Could not add the book.");
+                title.value = "";
+                title.focus();
+                await loadBooks();
+            } catch (error) {
+                message.textContent = error.message;
+            }
+        });
+
+        loadBooks().catch(error => { message.textContent = error.message; });
+    </script>
+</body>
+</html>
