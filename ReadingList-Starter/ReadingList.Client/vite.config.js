@@ -9,5 +9,10 @@ export default defineConfig({
     host: 'localhost',
     port: 5051,
     strictPort: true,
+    // Optional dev proxy: run with VITE_API_URL=/api/books to send API calls
+    // through this server (useful when the browser can't reach port 5050 directly).
+    proxy: {
+      '/api': 'http://localhost:5050',
+    },
   },
 })
